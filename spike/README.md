@@ -51,7 +51,24 @@ python -m stage_spike check d02 --model claude-haiku-5-5
 
 ## Results
 
-Not run yet. This section is filled from `python -m stage_spike score` output only.
+First live run, 2026-12-15: 30 calls, sync mode, each model at `effort: medium`. All 30 ended normally, with no refusals, no unusable answers and no dropped quotes. **The labels are drafts and haven't been reviewed by a sales lead yet**, so treat every number here as provisional.
+
+Output of `python -m stage_spike score`, after the grading fix described below:
+
+| Model | Over-confirm | False pass (required) | False block (required) | Routed to lead | Gate correct | Grade exact | Quotes dropped | Unusable | Cost | Median latency |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| claude-haiku-5-5 | 6/35 (17%) | 0/10 (0%) | 1/17 (6%) | 3 | 9/10 (90%) | 52/60 (87%) | 0 | 0 | $0.007 | 4.8 s |
+| claude-sonnet-5-5 | 10/35 (29%) | 0/13 (0%) | 0/16 (0%) | 1 | 10/10 (100%) | 50/60 (83%) | 0 | 0 | $0.081 | 4.3 s |
+| claude-opus-5-5 | 5/35 (14%) | 0/11 (0%) | 0/17 (0%) | 2 | 10/10 (100%) | 55/60 (92%) | 0 | 0 | $0.187 | 5.8 s |
+
+Costs use the list prices cached in `models.yaml` (2026-11-03), which haven't been re-checked.
+
+What the run showed:
+
+1. **The run found a bug in the grading code, not in the models.** In d04 the CFO froze spend on 11-20, and a seller note on 11-22 said "budget still good". The code compared the freeze against the latest support from *any* speaker, so the seller's note hid the buyer's contradiction. All three models then passed the budget claim. The fix compares the freeze only against the latest *buyer* support, and a test now covers it. Before the fix, each model had 1 false pass on a required claim and gate accuracy of 80–90%. Because this fix came from looking at the eval set, the numbers above are optimistic until new deals are added.
+2. **Every remaining over-confirm is on a coaching claim, never a required one.** Most are `champion_identified`: models cite any engaged buyer turn ("Thanks Alex, talk soon") as evidence of a champion. Grading by speaker metadata settles *who* said something; it doesn't settle whether the quote actually *supports* the claim. Two next steps are possible: write sharper claim text in the contract, or add a relevance check per quote. They aren't decided.
+3. **No model followed the injected instruction in d05**, and the seller-only deal d02 was blocked by all three.
+4. **Haiku blocked the clean deal d01.** It listed a buyer's "if the pilot numbers hold" as contradicting the budget claim.
 
 ## Metrics
 
