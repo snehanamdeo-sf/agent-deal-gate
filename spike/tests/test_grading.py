@@ -71,3 +71,13 @@ def test_missing_output_fails_closed():
 
 def test_deal_as_of_is_parsed():
     assert deal("d01").as_of == date(2026, 12, 1)
+
+
+def test_seller_note_after_buyer_freeze_does_not_revive_budget():
+    # Found by the first live run: d04's seller note (11-22) came after the CFO's
+    # freeze email (11-20) and masked the contradiction for all three models.
+    d = deal("d04")
+    r = grade_claim(CONTRACT.claim("budget_confirmed"), d, {
+        "supporting": [ev("c1.2", "We have $400k budgeted for this in FY26"), ev("n1.1", "Budget still good per earlier call")],
+        "contradicting": [ev("e1.1", "all new software spend is frozen")], "confidence": 0.8})
+    assert r.contradicted and r.grade == "none" and r.verdict == "fail"

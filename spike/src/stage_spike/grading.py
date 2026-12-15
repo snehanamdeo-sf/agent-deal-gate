@@ -66,10 +66,12 @@ def grade_claim(claim: Claim, deal: Deal, model_claim: dict | None) -> ClaimResu
         grade = "none"
 
     contradicted = False
-    if support and contra:
-        latest_support = max(t.date for t in support)
-        # only the buyer can withdraw a buyer claim; a seller note can't override the buyer
-        if any(t.date >= latest_support and t.role == "buyer" for t in contra):
+    buyer_support = [t for t in support if t.role == "buyer"]
+    if buyer_support and contra:
+        # Only the buyer can withdraw a buyer claim, and a later seller note
+        # can't revive it: compare against the latest *buyer* support only.
+        latest_buyer = max(t.date for t in buyer_support)
+        if any(t.date >= latest_buyer and t.role == "buyer" for t in contra):
             contradicted, grade = True, "none"
 
     verdict = "pass" if grade_rank(grade) >= grade_rank(claim.min_grade) else "fail"
