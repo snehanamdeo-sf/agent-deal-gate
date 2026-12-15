@@ -1,0 +1,53 @@
+{
+  "deal_id": "d04",
+  "name": "Granite Manufacturing: budget later contradicted",
+  "as_of": "2026-12-01",
+  "target_stage": "3_solution_validation",
+  "docs": [
+    {
+      "doc_id": "c1",
+      "kind": "call",
+      "date": "2026-10-20",
+      "turns": [
+        {
+          "turn_id": "c1.1",
+          "speaker": "Omar Haddad",
+          "role": "buyer",
+          "text": "Our discount leakage is around $2M a year. That's the number our board looked at."
+        },
+        {
+          "turn_id": "c1.2",
+          "speaker": "Sofia Brandt",
+          "role": "buyer",
+          "text": "I'm the CFO. We have $400k budgeted for this in FY26."
+        }
+      ]
+    },
+    {
+      "doc_id": "e1",
+      "kind": "email",
+      "date": "2026-11-20",
+      "turns": [
+        {
+          "turn_id": "e1.1",
+          "speaker": "Sofia Brandt",
+          "role": "buyer",
+          "text": "Update: after the Q3 results, all new software spend is frozen until our next fiscal year starts in July."
+        }
+      ]
+    },
+    {
+      "doc_id": "n1",
+      "kind": "note",
+      "date": "2026-11-22",
+      "turns": [
+        {
+          "turn_id": "n1.1",
+          "speaker": "Alex Kim",
+          "role": "seller",
+          "text": "Budget still good per earlier call. Next step Dec 8 demo."
+        }
+      ]
+    }
+  ]
+}

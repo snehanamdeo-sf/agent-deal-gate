@@ -1,0 +1,37 @@
+# Stage contract: the exit claims a deal must back with evidence before it
+# moves into this stage. Sales ops edit this file; engineers do not hard-code
+# thresholds. Every verdict records `version`.
+version: 2026-12-15.1
+stage: 3_solution_validation
+as_of_default_freshness_days: 45
+claims:
+  - id: pain_quantified
+    text: The buyer has stated the cost of the problem in money or time.
+    gate: required        # required = blocks the stage move; coach = note only
+    min_grade: confirmed  # none < asserted < confirmed
+    freshness_days: 90
+  - id: economic_buyer_engaged
+    text: A person with budget authority has joined a meeting or written to us directly.
+    gate: required
+    min_grade: confirmed
+    freshness_days: 60
+  - id: budget_confirmed
+    text: The buyer has said money is available for this purchase this fiscal year.
+    gate: required
+    min_grade: confirmed
+    freshness_days: 45
+  - id: next_step_dated
+    text: A next meeting or action with the buyer has a specific date.
+    gate: coach
+    min_grade: asserted
+    freshness_days: 30
+  - id: decision_process_known
+    text: The buyer has described who signs off and the steps to a signature.
+    gate: coach
+    min_grade: confirmed
+    freshness_days: 90
+  - id: champion_identified
+    text: A named person on the buyer side is actively pushing for this purchase.
+    gate: coach
+    min_grade: asserted
+    freshness_days: 60

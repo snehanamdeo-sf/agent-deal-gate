@@ -1,0 +1,8 @@
+# Models compared in the spike, with the effort each one runs at.
+# Prices: USD per million tokens, Anthropic list prices as cached 2026-11-03.
+# Re-check https://www.anthropic.com/pricing before a large run.
+batch_discount: 0.5
+models:
+  claude-haiku-5-5:  {effort: medium, input_usd_per_mtok: 0.10, output_usd_per_mtok: 0.50}
+  claude-sonnet-5-5: {effort: medium, input_usd_per_mtok: 2.00, output_usd_per_mtok: 10.00}
+  claude-opus-5-5:   {effort: medium, input_usd_per_mtok: 4.00, output_usd_per_mtok: 20.00}

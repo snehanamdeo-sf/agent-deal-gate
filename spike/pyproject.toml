@@ -1,0 +1,22 @@
+[project]
+name = "stage-spike"
+version = "0.1.0"
+description = "Spike: can a model tell buyer-confirmed sales evidence from seller assertions?"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["PyYAML>=6"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.80"]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
