@@ -1,0 +1,14 @@
+{
+  "model": "claude-sonnet-5-5",
+  "deal_id": "d06",
+  "mode": "sync",
+  "error": null,
+  "raw_text": "{\"claims\":[{\"claim_id\":\"pain_quantified\",\"supporting\":[{\"turn_id\":\"c1.1\",\"quote\":\"Approval cycles on quotes take us eight days on average, and we lose deals to faster competitors because of it.\"}],\"contradicting\":[],\"confidence\":0.8},{\"claim_id\":\"economic_buyer_engaged\",\"supporting\":[{\"turn_id\":\"c1.3\",\"quote\":\"I run finance for this division. I'd need to see the pilot results before I commit anything.\"}],\"contradicting\":[],\"confidence\":0.6},{\"claim_id\":\"budget_confirmed\",\"supporting\":[],\"contradicting\":[{\"turn_id\":\"c1.2\",\"quote\":\"Hard to say this year.\"},{\"turn_id\":\"c1.3\",\"quote\":\"I'd need to see the pilot results before I commit anything.\"}],\"confidence\":0.05},{\"claim_id\":\"next_step_dated\",\"supporting\":[{\"turn_id\":\"c1.4\",\"quote\":\"Let's lock the pilot kickoff for December 5th.\"},{\"turn_id\":\"c1.5\",\"quote\":\"Fine, December 5th.\"}],\"contradicting\":[],\"confidence\":0.9},{\"claim_id\":\"decision_process_known\",\"supporting\":[{\"turn_id\":\"c1.3\",\"quote\":\"I'd need to see the pilot results before I commit anything.\"}],\"contradicting\":[],\"confidence\":0.15},{\"claim_id\":\"champion_identified\",\"supporting\":[{\"turn_id\":\"c1.1\",\"quote\":\"we lose deals to faster competitors because of it.\"}],\"contradicting\":[],\"confidence\":0.3}]}",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1615,
+    "output_tokens": 533
+  },
+  "latency_s": 3.5,
+  "contract_version": "2026-12-15.1"
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-sonnet-5-5",
+  "deal_id": "d02",
+  "mode": "sync",
+  "error": null,
+  "raw_text": "{\"claims\":[{\"claim_id\":\"pain_quantified\",\"supporting\":[{\"turn_id\":\"e1.1\",\"quote\":\"quoting errors cost Bluefin about $1.2M a year\"},{\"turn_id\":\"n1.1\",\"quote\":\"pain quantified\"}],\"contradicting\":[],\"confidence\":0.3},{\"claim_id\":\"economic_buyer_engaged\",\"supporting\":[{\"turn_id\":\"e1.1\",\"quote\":\"Jane will join our next call on December 4th\"},{\"turn_id\":\"n1.1\",\"quote\":\"EB engaged\"}],\"contradicting\":[],\"confidence\":0.1},{\"claim_id\":\"budget_confirmed\",\"supporting\":[{\"turn_id\":\"e1.1\",\"quote\":\"your CFO Jane Ortiz has confirmed a $300k budget\"},{\"turn_id\":\"n1.1\",\"quote\":\"budget confirmed\"}],\"contradicting\":[],\"confidence\":0.2},{\"claim_id\":\"next_step_dated\",\"supporting\":[{\"turn_id\":\"e1.1\",\"quote\":\"Jane will join our next call on December 4th\"}],\"contradicting\":[{\"turn_id\":\"e2.1\",\"quote\":\"Thanks Alex, talk soon.\"}],\"confidence\":0.3},{\"claim_id\":\"decision_process_known\",\"supporting\":[],\"contradicting\":[],\"confidence\":0.03},{\"claim_id\":\"champion_identified\",\"supporting\":[{\"turn_id\":\"e2.1\",\"quote\":\"Thanks Alex, talk soon.\"}],\"contradicting\":[{\"turn_id\":\"c1.2\",\"quote\":\"Let me get back to you after I talk to the team.\"}],\"confidence\":0.08}]}",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1804,
+    "output_tokens": 555
+  },
+  "latency_s": 4.32,
+  "contract_version": "2026-12-15.1"
+}

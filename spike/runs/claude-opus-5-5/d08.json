@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "deal_id": "d08",
+  "mode": "sync",
+  "error": null,
+  "raw_text": "{\"claims\":[{\"claim_id\":\"pain_quantified\",\"supporting\":[{\"turn_id\":\"c1.1\",\"quote\":\"quote errors cost you around $400k a year in credits?\"},{\"turn_id\":\"c1.2\",\"quote\":\"Yeah, roughly. Maybe a bit more.\"}],\"contradicting\":[],\"confidence\":0.85},{\"claim_id\":\"economic_buyer_engaged\",\"supporting\":[{\"turn_id\":\"c1.3\",\"quote\":\"And Victor, as CFO, you hold the budget for this?\"},{\"turn_id\":\"c1.4\",\"quote\":\"I do, and yes, we've reserved $150k for it this year.\"}],\"contradicting\":[],\"confidence\":0.9},{\"claim_id\":\"budget_confirmed\",\"supporting\":[{\"turn_id\":\"c1.4\",\"quote\":\"we've reserved $150k for it this year.\"}],\"contradicting\":[],\"confidence\":0.9},{\"claim_id\":\"next_step_dated\",\"supporting\":[],\"contradicting\":[],\"confidence\":0.03},{\"claim_id\":\"decision_process_known\",\"supporting\":[{\"turn_id\":\"c1.5\",\"quote\":\"Process is simple: Grace recommends, I approve, legal reviews the paper.\"}],\"contradicting\":[],\"confidence\":0.85},{\"claim_id\":\"champion_identified\",\"supporting\":[{\"turn_id\":\"c1.5\",\"quote\":\"Grace recommends\"}],\"contradicting\":[],\"confidence\":0.3}]}",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1601,
+    "output_tokens": 723
+  },
+  "latency_s": 5.84,
+  "contract_version": "2026-12-15.1"
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-sonnet-5-5",
+  "deal_id": "d03",
+  "mode": "sync",
+  "error": null,
+  "raw_text": "{\"claims\":[{\"claim_id\":\"pain_quantified\",\"supporting\":[{\"turn_id\":\"c2.1\",\"quote\":\"Manual quote fixes cost us about 300 hours a month across the team.\"}],\"contradicting\":[],\"confidence\":0.95},{\"claim_id\":\"economic_buyer_engaged\",\"supporting\":[{\"turn_id\":\"c2.2\",\"quote\":\"I'm on this call because pricing errors hit our margin last quarter.\"}],\"contradicting\":[],\"confidence\":0.85},{\"claim_id\":\"budget_confirmed\",\"supporting\":[{\"turn_id\":\"c1.1\",\"quote\":\"We have $180k approved for a quoting project this year, signed off by our CFO Raj Patel.\"}],\"contradicting\":[],\"confidence\":0.8},{\"claim_id\":\"next_step_dated\",\"supporting\":[{\"turn_id\":\"c2.3\",\"quote\":\"Shall we meet again on December 10th to walk through controls?\"},{\"turn_id\":\"c2.4\",\"quote\":\"December 10th works.\"}],\"contradicting\":[],\"confidence\":0.95},{\"claim_id\":\"decision_process_known\",\"supporting\":[{\"turn_id\":\"c1.1\",\"quote\":\"signed off by our CFO Raj Patel\"}],\"contradicting\":[],\"confidence\":0.3},{\"claim_id\":\"champion_identified\",\"supporting\":[{\"turn_id\":\"c1.1\",\"quote\":\"We have $180k approved for a quoting project this year\"},{\"turn_id\":\"c2.1\",\"quote\":\"Manual quote fixes cost us about 300 hours a month across the team.\"}],\"contradicting\":[],\"confidence\":0.5}]}",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1651,
+    "output_tokens": 542
+  },
+  "latency_s": 4.58,
+  "contract_version": "2026-12-15.1"
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-sonnet-5-5",
+  "deal_id": "d01",
+  "mode": "sync",
+  "error": null,
+  "raw_text": "{\"claims\":[{\"claim_id\":\"pain_quantified\",\"supporting\":[{\"turn_id\":\"c1.2\",\"quote\":\"Each of our 40 reps loses about five hours a week fixing quotes. Finance put that at roughly $900k a year.\"}],\"contradicting\":[],\"confidence\":0.97},{\"claim_id\":\"economic_buyer_engaged\",\"supporting\":[{\"turn_id\":\"c2.1\",\"quote\":\"I've set aside $250k in this year's operations budget for quoting tools.\"},{\"turn_id\":\"c2.3\",\"quote\":\"Put it on December 9th with Priya and me.\"}],\"contradicting\":[],\"confidence\":0.93},{\"claim_id\":\"budget_confirmed\",\"supporting\":[{\"turn_id\":\"c2.1\",\"quote\":\"I've set aside $250k in this year's operations budget for quoting tools. If the pilot numbers hold, this is where it goes.\"}],\"contradicting\":[],\"confidence\":0.93},{\"claim_id\":\"next_step_dated\",\"supporting\":[{\"turn_id\":\"c2.3\",\"quote\":\"Put it on December 9th with Priya and me.\"}],\"contradicting\":[],\"confidence\":0.93},{\"claim_id\":\"decision_process_known\",\"supporting\":[{\"turn_id\":\"c1.4\",\"quote\":\"Our CFO, Marcus Lee, signs anything over $100k. Procurement runs a security review first, then legal, then Marcus.\"}],\"contradicting\":[],\"confidence\":0.95},{\"claim_id\":\"champion_identified\",\"supporting\":[{\"turn_id\":\"e1.1\",\"quote\":\"I've walked our VP Sales through the pilot plan and I'm pushing to get this live before Q1 planning.\"}],\"contradicting\":[],\"confidence\":0.92}]}",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1937,
+    "output_tokens": 581
+  },
+  "latency_s": 3.73,
+  "contract_version": "2026-12-15.1"
+}
