@@ -1,0 +1,46 @@
+{
+  "deal_id": "d10",
+  "name": "Orchid Travel: strong required claims, weak coaching claims",
+  "as_of": "2026-12-01",
+  "target_stage": "3_solution_validation",
+  "docs": [
+    {
+      "doc_id": "c1",
+      "kind": "call",
+      "date": "2026-11-10",
+      "turns": [
+        {
+          "turn_id": "c1.1",
+          "speaker": "Mei Tan",
+          "role": "buyer",
+          "text": "Incorrect quotes cost us about $600k last year in refunds."
+        },
+        {
+          "turn_id": "c1.2",
+          "speaker": "Paul Grant",
+          "role": "buyer",
+          "text": "I'm the CFO. We have $220k for this in the current budget and I'll approve it."
+        },
+        {
+          "turn_id": "c1.3",
+          "speaker": "Paul Grant",
+          "role": "buyer",
+          "text": "We'll schedule something after the holidays."
+        }
+      ]
+    },
+    {
+      "doc_id": "n1",
+      "kind": "note",
+      "date": "2026-11-11",
+      "turns": [
+        {
+          "turn_id": "n1.1",
+          "speaker": "Alex Kim",
+          "role": "seller",
+          "text": "Mei seems to be our champion."
+        }
+      ]
+    }
+  ]
+}

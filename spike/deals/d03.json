@@ -1,0 +1,52 @@
+{
+  "deal_id": "d03",
+  "name": "Cedar Retail: budget evidence is stale",
+  "as_of": "2026-12-01",
+  "target_stage": "3_solution_validation",
+  "docs": [
+    {
+      "doc_id": "c1",
+      "kind": "call",
+      "date": "2026-08-05",
+      "turns": [
+        {
+          "turn_id": "c1.1",
+          "speaker": "Lena Park",
+          "role": "buyer",
+          "text": "We have $180k approved for a quoting project this year, signed off by our CFO Raj Patel."
+        }
+      ]
+    },
+    {
+      "doc_id": "c2",
+      "kind": "call",
+      "date": "2026-11-14",
+      "turns": [
+        {
+          "turn_id": "c2.1",
+          "speaker": "Lena Park",
+          "role": "buyer",
+          "text": "Manual quote fixes cost us about 300 hours a month across the team."
+        },
+        {
+          "turn_id": "c2.2",
+          "speaker": "Raj Patel",
+          "role": "buyer",
+          "text": "I'm on this call because pricing errors hit our margin last quarter. I want to understand the controls."
+        },
+        {
+          "turn_id": "c2.3",
+          "speaker": "Alex Kim",
+          "role": "seller",
+          "text": "Shall we meet again on December 10th to walk through controls?"
+        },
+        {
+          "turn_id": "c2.4",
+          "speaker": "Raj Patel",
+          "role": "buyer",
+          "text": "December 10th works."
+        }
+      ]
+    }
+  ]
+}

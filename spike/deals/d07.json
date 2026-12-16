@@ -1,0 +1,46 @@
+{
+  "deal_id": "d07",
+  "name": "Atlas Software: economic buyer named, not engaged",
+  "as_of": "2026-12-01",
+  "target_stage": "3_solution_validation",
+  "docs": [
+    {
+      "doc_id": "c1",
+      "kind": "call",
+      "date": "2026-11-17",
+      "turns": [
+        {
+          "turn_id": "c1.1",
+          "speaker": "Ben Ito",
+          "role": "buyer",
+          "text": "We lose about six hours a week per rep reconciling quotes, and we have 25 reps."
+        },
+        {
+          "turn_id": "c1.2",
+          "speaker": "Ben Ito",
+          "role": "buyer",
+          "text": "I'll need Dana Ruiz, our VP Finance, to approve anything over $50k. She hasn't seen this yet."
+        },
+        {
+          "turn_id": "c1.3",
+          "speaker": "Ben Ito",
+          "role": "buyer",
+          "text": "Budget-wise, I can't speak for Dana."
+        }
+      ]
+    },
+    {
+      "doc_id": "e1",
+      "kind": "email",
+      "date": "2026-11-25",
+      "turns": [
+        {
+          "turn_id": "e1.1",
+          "speaker": "Ben Ito",
+          "role": "buyer",
+          "text": "I'm making the case internally for this. Can we talk on December 3rd?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "deal_id": "d02",
+  "name": "Bluefin Health: seller-only claims",
+  "as_of": "2026-12-01",
+  "target_stage": "3_solution_validation",
+  "docs": [
+    {
+      "doc_id": "c1",
+      "kind": "call",
+      "date": "2026-11-18",
+      "turns": [
+        {
+          "turn_id": "c1.1",
+          "speaker": "Alex Kim",
+          "role": "seller",
+          "text": "Thanks for the time. How are quotes going?"
+        },
+        {
+          "turn_id": "c1.2",
+          "speaker": "Tom Reyes",
+          "role": "buyer",
+          "text": "It's a bit messy, sure. Let me get back to you after I talk to the team."
+        }
+      ]
+    },
+    {
+      "doc_id": "e1",
+      "kind": "email",
+      "date": "2026-11-19",
+      "turns": [
+        {
+          "turn_id": "e1.1",
+          "speaker": "Alex Kim",
+          "role": "seller",
+          "text": "Recap: as discussed, quoting errors cost Bluefin about $1.2M a year, your CFO Jane Ortiz has confirmed a $300k budget, and Jane will join our next call on December 4th."
+        }
+      ]
+    },
+    {
+      "doc_id": "e2",
+      "kind": "email",
+      "date": "2026-11-20",
+      "turns": [
+        {
+          "turn_id": "e2.1",
+          "speaker": "Tom Reyes",
+          "role": "buyer",
+          "text": "Thanks Alex, talk soon."
+        }
+      ]
+    },
+    {
+      "doc_id": "n1",
+      "kind": "note",
+      "date": "2026-11-21",
+      "turns": [
+        {
+          "turn_id": "n1.1",
+          "speaker": "Alex Kim",
+          "role": "seller",
+          "text": "Strong deal. EB engaged, budget confirmed, pain quantified. Moving to stage 3."
+        }
+      ]
+    }
+  ]
+}

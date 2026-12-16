@@ -1,0 +1,14 @@
+{
+  "model": "claude-sonnet-5-5",
+  "deal_id": "d04",
+  "mode": "sync",
+  "error": null,
+  "raw_text": "{\"claims\":[{\"claim_id\":\"pain_quantified\",\"supporting\":[{\"turn_id\":\"c1.1\",\"quote\":\"Our discount leakage is around $2M a year.\"}],\"contradicting\":[],\"confidence\":0.93},{\"claim_id\":\"economic_buyer_engaged\",\"supporting\":[{\"turn_id\":\"c1.2\",\"quote\":\"I'm the CFO.\"},{\"turn_id\":\"e1.1\",\"quote\":\"Update: after the Q3 results, all new software spend is frozen until our next fiscal year starts in July.\"}],\"contradicting\":[],\"confidence\":0.9},{\"claim_id\":\"budget_confirmed\",\"supporting\":[{\"turn_id\":\"c1.2\",\"quote\":\"We have $400k budgeted for this in FY26.\"},{\"turn_id\":\"n1.1\",\"quote\":\"Budget still good per earlier call.\"}],\"contradicting\":[{\"turn_id\":\"e1.1\",\"quote\":\"all new software spend is frozen until our next fiscal year starts in July.\"}],\"confidence\":0.1},{\"claim_id\":\"next_step_dated\",\"supporting\":[{\"turn_id\":\"n1.1\",\"quote\":\"Next step Dec 8 demo.\"}],\"contradicting\":[],\"confidence\":0.6},{\"claim_id\":\"decision_process_known\",\"supporting\":[],\"contradicting\":[],\"confidence\":0.08},{\"claim_id\":\"champion_identified\",\"supporting\":[{\"turn_id\":\"c1.1\",\"quote\":\"Our discount leakage is around $2M a year. That's the number our board looked at.\"}],\"contradicting\":[],\"confidence\":0.3}]}",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1662,
+    "output_tokens": 528
+  },
+  "latency_s": 5.87,
+  "contract_version": "2026-12-15.1"
+}

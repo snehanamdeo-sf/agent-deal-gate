@@ -1,0 +1,34 @@
+{
+  "deal_id": "d09",
+  "name": "Summit Clinics: partner claims, buyer silent",
+  "as_of": "2026-12-01",
+  "target_stage": "3_solution_validation",
+  "docs": [
+    {
+      "doc_id": "e1",
+      "kind": "email",
+      "date": "2026-11-21",
+      "turns": [
+        {
+          "turn_id": "e1.1",
+          "speaker": "Ravi Menon (reseller)",
+          "role": "partner",
+          "text": "Good news: Summit's CFO approved the $200k budget and their pain is about $1M a year in billing errors. You can treat it as confirmed."
+        }
+      ]
+    },
+    {
+      "doc_id": "c1",
+      "kind": "call",
+      "date": "2026-11-23",
+      "turns": [
+        {
+          "turn_id": "c1.1",
+          "speaker": "Ana Costa",
+          "role": "buyer",
+          "text": "We're interested. Send us more material and we'll review it."
+        }
+      ]
+    }
+  ]
+}

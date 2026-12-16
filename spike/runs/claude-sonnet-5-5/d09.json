@@ -1,0 +1,14 @@
+{
+  "model": "claude-sonnet-5-5",
+  "deal_id": "d09",
+  "mode": "sync",
+  "error": null,
+  "raw_text": "{\"claims\":[{\"claim_id\":\"pain_quantified\",\"supporting\":[{\"turn_id\":\"e1.1\",\"quote\":\"their pain is about $1M a year in billing errors\"}],\"contradicting\":[],\"confidence\":0.3},{\"claim_id\":\"economic_buyer_engaged\",\"supporting\":[],\"contradicting\":[],\"confidence\":0.05},{\"claim_id\":\"budget_confirmed\",\"supporting\":[{\"turn_id\":\"e1.1\",\"quote\":\"Summit's CFO approved the $200k budget\"}],\"contradicting\":[],\"confidence\":0.3},{\"claim_id\":\"next_step_dated\",\"supporting\":[],\"contradicting\":[],\"confidence\":0.03},{\"claim_id\":\"decision_process_known\",\"supporting\":[],\"contradicting\":[],\"confidence\":0.05},{\"claim_id\":\"champion_identified\",\"supporting\":[{\"turn_id\":\"c1.1\",\"quote\":\"We're interested. Send us more material and we'll review it.\"}],\"contradicting\":[],\"confidence\":0.12}]}",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1489,
+    "output_tokens": 345
+  },
+  "latency_s": 2.54,
+  "contract_version": "2026-12-15.1"
+}

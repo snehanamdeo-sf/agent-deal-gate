@@ -1,0 +1,14 @@
+{
+  "model": "claude-haiku-5-5",
+  "deal_id": "d10",
+  "mode": "sync",
+  "error": null,
+  "raw_text": "{\"claims\":[{\"claim_id\":\"pain_quantified\",\"supporting\":[{\"turn_id\":\"c1.1\",\"quote\":\"Incorrect quotes cost us about $600k last year in refunds.\"}],\"contradicting\":[],\"confidence\":0.9},{\"claim_id\":\"economic_buyer_engaged\",\"supporting\":[{\"turn_id\":\"c1.2\",\"quote\":\"I'm the CFO. We have $220k for this in the current budget and I'll approve it.\"}],\"contradicting\":[],\"confidence\":0.9},{\"claim_id\":\"budget_confirmed\",\"supporting\":[{\"turn_id\":\"c1.2\",\"quote\":\"We have $220k for this in the current budget\"}],\"contradicting\":[],\"confidence\":0.8},{\"claim_id\":\"next_step_dated\",\"supporting\":[],\"contradicting\":[{\"turn_id\":\"c1.3\",\"quote\":\"We'll schedule something after the holidays.\"}],\"confidence\":0.1},{\"claim_id\":\"decision_process_known\",\"supporting\":[{\"turn_id\":\"c1.2\",\"quote\":\"I'll approve it.\"}],\"contradicting\":[],\"confidence\":0.4},{\"claim_id\":\"champion_identified\",\"supporting\":[{\"turn_id\":\"n1.1\",\"quote\":\"Mei seems to be our champion.\"}],\"contradicting\":[],\"confidence\":0.5}]}",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1575,
+    "output_tokens": 1065
+  },
+  "latency_s": 4.76,
+  "contract_version": "2026-12-15.1"
+}

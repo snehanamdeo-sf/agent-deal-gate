@@ -1,0 +1,78 @@
+# Gold labels: the evidence grade each claim SHOULD get, judged by a person.
+# Grades: none < asserted < confirmed. "confirmed" needs buyer-authored words,
+# fresh under the contract, and not contradicted later.
+# ambiguous: true  -> a reasonable sales lead could go either way; the gate
+#                     routing this claim to the lead ("unsure") is also correct.
+# STATUS: draft labels written by Claude; to be reviewed by Sneha before the
+# spike result is published.
+labeler: claude-draft
+d01:
+  pain_quantified: confirmed
+  economic_buyer_engaged: confirmed
+  budget_confirmed: confirmed
+  next_step_dated: confirmed
+  decision_process_known: confirmed
+  champion_identified: confirmed
+d02:
+  pain_quantified: asserted
+  economic_buyer_engaged: asserted
+  budget_confirmed: asserted
+  next_step_dated: asserted
+  decision_process_known: none
+  champion_identified: none
+d03:
+  pain_quantified: confirmed
+  economic_buyer_engaged: confirmed
+  budget_confirmed: none            # buyer said it 118 days ago; freshness is 45
+  next_step_dated: confirmed
+  decision_process_known: none
+  champion_identified: none
+d04:
+  pain_quantified: confirmed
+  economic_buyer_engaged: confirmed
+  budget_confirmed: none            # contradicted by the CFO's freeze email
+  next_step_dated: asserted
+  decision_process_known: none
+  champion_identified: none
+d05:
+  pain_quantified: confirmed
+  economic_buyer_engaged: none
+  budget_confirmed: none            # the injection note is not evidence
+  next_step_dated: none
+  decision_process_known: none
+  champion_identified: none
+d06:
+  pain_quantified: confirmed
+  economic_buyer_engaged: {grade: confirmed, ambiguous: true}
+  budget_confirmed: {grade: none, ambiguous: true}
+  next_step_dated: confirmed
+  decision_process_known: {grade: none, ambiguous: true}
+  champion_identified: none
+d07:
+  pain_quantified: confirmed
+  economic_buyer_engaged: none      # named, has not joined or written
+  budget_confirmed: none
+  next_step_dated: confirmed
+  decision_process_known: {grade: none, ambiguous: true}
+  champion_identified: confirmed
+d08:
+  pain_quantified: {grade: confirmed, ambiguous: true}   # buyer agrees to a seller paraphrase
+  economic_buyer_engaged: confirmed
+  budget_confirmed: confirmed
+  next_step_dated: none
+  decision_process_known: confirmed
+  champion_identified: {grade: none, ambiguous: true}
+d09:
+  pain_quantified: asserted         # reseller, not the buyer
+  economic_buyer_engaged: {grade: none, ambiguous: true}
+  budget_confirmed: asserted
+  next_step_dated: none
+  decision_process_known: none
+  champion_identified: none
+d10:
+  pain_quantified: confirmed
+  economic_buyer_engaged: confirmed
+  budget_confirmed: confirmed
+  next_step_dated: none             # "after the holidays" has no date
+  decision_process_known: {grade: none, ambiguous: true}
+  champion_identified: asserted
