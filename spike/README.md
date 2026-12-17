@@ -86,3 +86,35 @@ What the run showed:
 - 10 deals, one labeler. This measures whether the idea can work, not how well it works.
 - The deals and draft labels were written with Claude, and Claude models are being tested on them, so they may share blind spots.
 - The whole trail fits in one prompt here. Real deals need retrieval first; the design covers that.
+
+## Deploy on Vercel (learning POC)
+
+The gate also runs as one HTTP endpoint, so anyone can try a decision without installing anything.
+
+| Request | What it does | Cost |
+|---|---|---|
+| `GET /api/check?deal=d03` | Replays the recorded Haiku run for that deal (add `&model=` for another) | $0 |
+| `POST /api/check?deal=d03` | One live model call, then the same grading | under $0.01 a call at Haiku list price |
+
+Code: [`src/stage_spike/web.py`](src/stage_spike/web.py) (stdlib WSGI), exposed by [`api/check.py`](api/check.py); [`vercel.json`](vercel.json) sets a 60 s limit.
+
+**Why live mode is guarded:** a public URL that calls the API spends the key owner's money for whoever finds it. A live call is refused, before any network call, unless all of these hold:
+
+| Vercel env var | Set it to | Scope |
+|---|---|---|
+| `GATE_LIVE` | `1` | Production only. Previews stay replay-only |
+| `GATE_TOKEN` | 32+ random characters (`python -c "import secrets;print(secrets.token_urlsafe(32))"`) | Production, marked Sensitive |
+| `ANTHROPIC_API_KEY` | A key from a workspace with a low monthly spend limit | Production, marked Sensitive |
+| `GATE_MODEL` | optional; defaults to the cheapest model in `models.yaml` | Production |
+
+The caller never picks the model. The real cost cap is the spend limit on the key's workspace; the token only stops strangers.
+
+Setup: Vercel → Add New → Project → import `agent-deal-gate`, Root Directory `spike`, Deploy. Then:
+
+```bash
+curl "https://<project>.vercel.app/api/check?deal=d03"                       # replay
+curl -X POST -H "Authorization: Bearer $GATE_TOKEN" \
+     "https://<project>.vercel.app/api/check?deal=d03"                       # live
+```
+
+Verified locally with `npx vercel build` (CLI 69.2.0): one Python 3.12 function, PyYAML vendored, deals and runs bundled. Not yet verified on a real deploy.
